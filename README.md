@@ -51,7 +51,7 @@ Resources for you that may be helpful:
 - [More on inheritance](#inheritance)
 - [More on interfaces](#about-interfaces)
 - [More on abstract classes](#about-abstract-classes)
-- [Information on gross pay, net pay, & taxes](#about-gross-pay-taxes)
+- [Information on gross pay, net pay, & taxes](#about-gross-pay--taxes)
 
 3. Create the `Payable` interface and implement per the diagram.
 4. Create & implement `Supplier.java` per the diagram.
